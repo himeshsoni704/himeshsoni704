@@ -5,7 +5,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Computer+Science+undergraduate;Quantum+computing+%C2%B7+Machine+learning+%C2%B7+Computer+vision;Building+systems%2C+asking+why+they+work)](https://git.io/typing-svg)
 
-**B.Tech. Computer Science, BITS Pilani, Dubai Campus** · CGPA 9.69/10
 Quantum computing · machine learning · computer vision · intelligent systems
 
 [Portfolio](https://github.com/himeshsoni704/Portfolio) · [LinkedIn](https://www.linkedin.com/in/himesh-soni-994326310/) · [Email](mailto:himeshsoni704@gmail.com)
