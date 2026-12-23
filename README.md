@@ -7,7 +7,7 @@
 
 Quantum computing · machine learning · computer vision · intelligent systems
 
-[Portfolio](https://github.com/himeshsoni704/Portfolio) · [LinkedIn](https://www.linkedin.com/in/himesh-soni-994326310/) · [Email](mailto:himeshsoni704@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/himesh-soni-994326310/) · [Email](mailto:himeshsoni704@gmail.com)
 
 </div>
 
